@@ -1,0 +1,10 @@
+[project]
+name = "bilingual-rag-eval-lab"
+version = "0.1.0"
+description = "Offline Arabic/English retrieval and evidence-selection benchmark"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
